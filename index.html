@@ -3,43 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Telegram Bot for Small Shops — auto-reply, close orders, 24/7</title>
-<meta name="description" content="A Telegram bot that answers your customers, closes orders and sends payment reminders for small shops. Live in 24 hours. From $49.">
+<title>Telegram Shop Bot: auto-reply, take orders, 24/7</title>
+<meta name="description" content="A Telegram bot that answers your customers, takes orders and sends payment reminders for small shops. Ready the same day. Starter from $9.">
+<meta name="theme-color" content="#0b1220">
+<meta name="robots" content="index, follow">
 <meta property="og:title" content="Telegram Bot for Small Shops">
-<meta property="og:description" content="Auto-reply, close orders and remind customers 24/7. Live in 24 hours.">
+<meta property="og:description" content="Auto-reply, take orders and remind customers 24/7. Ready the same day.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ndt9xx.github.io/ai-survival-shop/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://ndt9xx.github.io/ai-survival-shop/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232dd4a7'/%3E%3Cpath d='M9 11h14M9 16h10M9 21h7' stroke='%230b1220' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Telegram Bot for Small Shops", "url": "https://ndt9xx.github.io/ai-survival-shop/", "email": "postmaster@tekdt.qzz.io"}, {"@type": "Service", "name": "Telegram Bot for Small Shops", "serviceType": "Telegram bot setup and automation for small shops", "description": "A Telegram bot that answers your customers, takes orders and sends payment reminders. Ready for your shop the same day.", "url": "https://ndt9xx.github.io/ai-survival-shop/", "areaServed": "Worldwide", "provider": {"@type": "Organization", "name": "Telegram Bot for Small Shops"}, "offers": [{"@type": "Offer", "name": "Starter", "price": "9", "priceCurrency": "USD", "description": "1 bot for 1 shop; FAQ answers + order taking; Guided online setup; 7 days of support"}, {"@type": "Offer", "name": "Best Seller", "price": "19", "priceCurrency": "USD", "description": "Unlimited conversations; Automatic payment reminders; Daily orders report; Priority support and updates"}, {"@type": "Offer", "name": "Multi-shop", "price": "39", "priceCurrency": "USD", "description": "Multiple bots and shops; Everything in one place; Custom sales flows; Dedicated support"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. You give us your Telegram bot account and the answers you want it to use."}}, {"@type": "Question", "name": "How fast can it go live?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the same day, once we have what we need."}}, {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Crypto only: USDC (Base) or USDT (BSC). We do not use bank transfer. You pay after the bot runs in a short trial."}}, {"@type": "Question", "name": "Does it connect to my existing store?", "acceptedAnswer": {"@type": "Answer", "text": "It does not have to. We can connect Google Sheets, Sapo or Haravan if you want."}}]}], "dateModified": "2026-12-06"}</script>
 <style>
-:root{--bg:#0b1220;--card:#131c2e;--ink:#e8eefc;--mut:#9fb0cc;--acc:#2dd4a7;--acc2:#3b82f6;--line:#243149}
-*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--acc)}.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{padding:64px 0 40px;text-align:center;background:radial-gradient(60% 90% at 50% 0,#14324f 0,var(--bg) 70%)}
-h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}
-.lead{color:var(--mut);font-size:18px;max-width:640px;margin:0 auto 24px}
-.cta{display:inline-block;background:var(--acc);color:#04231b;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none;margin:6px}
+:root{--bg:#080d18;--panel:#111a2b;--card:#131c2e;--ink:#e8eefc;--mut:#9fb0cc;--acc:#2dd4a7;--acc2:#4f8cff;--line:#243149;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{padding:84px 0 56px;text-align:center;background:radial-gradient(62% 95% at 50% 0,#16324f 0,var(--bg) 72%)}
+.badge{display:inline-block;font-size:13px;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:5px 13px;margin-bottom:18px}
+h1{font-size:clamp(30px,5.2vw,50px);margin:0 0 14px;line-height:1.12;letter-spacing:-.02em}
+.lead{color:var(--mut);font-size:19px;max-width:660px;margin:0 auto 26px}
+.cta{display:inline-block;background:var(--acc);color:#04231b;font-weight:700;padding:14px 26px;border-radius:12px;margin:6px;transition:transform .15s ease}
+.cta:hover{transform:translateY(-1px);text-decoration:none}
 .cta.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
-section{padding:40px 0}
-h2{font-size:24px;margin:0 0 18px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card h3{margin:0 0 8px}.price{font-size:26px;font-weight:800;color:var(--acc)}
-.price small{display:block;font-size:13px;color:var(--mut);font-weight:500}
-ul{padding-left:20px;margin:10px 0}li{margin:6px 0;color:var(--mut)}
+section{padding:46px 0}
+h2{font-size:26px;margin:0 0 20px;letter-spacing:-.01em}
+h2 + .note{margin-top:-8px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
+.card{background:linear-gradient(180deg,var(--card),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 8px;font-size:18px}
+.price{font-size:28px;font-weight:800;color:var(--acc);letter-spacing:-.01em}
+.price small{display:block;font-size:13px;color:var(--mut);font-weight:500;margin-top:2px}
+ul{padding-left:20px;margin:10px 0}li{margin:7px 0;color:var(--mut)}
 .pop{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
-form{display:grid;gap:10px;max-width:520px}
-input,textarea{background:#0e1626;border:1px solid var(--line);color:var(--ink);padding:12px;border-radius:10px;font:inherit}
-button{background:var(--acc2);color:#fff;border:0;padding:13px 20px;border-radius:10px;font-weight:700;cursor:pointer}
+.ic{font-size:22px}
+ol{color:var(--mut);padding-left:20px}
+form{display:grid;gap:11px;max-width:540px}
+input,textarea{background:#0c1524;border:1px solid var(--line);color:var(--ink);padding:13px;border-radius:11px;font:inherit}
+button{background:var(--acc2);color:#fff;border:0;padding:14px 20px;border-radius:11px;font-weight:700;cursor:pointer}
+button:hover{filter:brightness(1.07)}
 .note{color:var(--mut);font-size:14px}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px;text-align:center}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:8px 0}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px;text-align:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 19px;margin:9px 0}
 summary{cursor:pointer;font-weight:600}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<h1>A Telegram bot that answers your customers and closes orders</h1>
-<p class="lead">When a customer messages at 2am, they still get an answer. The bot quotes prices, takes orders and sends payment reminders — set up in 24 hours.</p>
+<span class="badge">Telegram automation for small shops</span>
+<h1>A Telegram bot that answers your customers and takes orders</h1>
+<p class="lead">At 2am a customer sends a message and still gets an answer. The bot quotes prices, takes orders and sends payment reminders, ready the same day.</p>
 <a class="cta" href="#contact">Get my bot</a>
 <a class="cta alt" href="#pricing">See pricing</a>
 </div></header>
@@ -48,31 +63,40 @@ summary{cursor:pointer;font-weight:600}
 <h2>What you get</h2>
 <div class="grid">
 <div class="card"><h3>✅</h3><p>Answers common questions automatically (prices, stock, hours, shipping)</p></div>
-<div class="card"><h3>✅</h3><p>Takes orders right inside Telegram and keeps them organised</p></div>
+<div class="card"><h3>✅</h3><p>Takes orders right inside Telegram and keeps them in one place</p></div>
 <div class="card"><h3>✅</h3><p>Sends payment reminders and follows up with returning customers</p></div>
 <div class="card"><h3>✅</h3><p>Alerts you when a new order arrives or a customer needs a human</p></div>
-<div class="card"><h3>✅</h3><p>Live within 24 hours, with a short how-to video</p></div>
+<div class="card"><h3>✅</h3><p>Live the same day, with a short how-to guide</p></div>
 </div>
+</section>
+
+<section class="wrap" id="how">
+<h2>How it works</h2>
+<ol>
+<li>Tell us your shop and the answers the bot should give.</li>
+<li>We set the bot up for your Telegram account the same day.</li>
+<li>Try it on real chats, then pay once it works.</li>
+</ol>
 </section>
 
 <section class="wrap" id="pricing">
 <h2>Clear pricing</h2>
 <div class="grid">
-<div class="card"><h3>Starter</h3><div class="price">$49<small>one-time</small></div><ul><li>1 bot for 1 shop</li><li>FAQ answers + order taking</li><li>Guided online setup</li><li>7 days of support</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
-<div class="card pop"><h3>Best Seller</h3><div class="price">$49 + $19/mo<small>most popular</small></div><ul><li>Unlimited conversations</li><li>Automatic payment reminders</li><li>Daily orders report</li><li>Priority support and updates</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
-<div class="card"><h3>Multi-shop</h3><div class="price">$99 + $39/mo<small>3+ shops</small></div><ul><li>Multiple bots and shops</li><li>Everything in one place</li><li>Custom sales flows</li><li>Dedicated support</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
+<div class="card"><h3>Starter</h3><div class="price">$9<small>one-time</small></div><ul><li>1 bot for 1 shop</li><li>FAQ answers + order taking</li><li>Guided online setup</li><li>7 days of support</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
+<div class="card pop"><h3>Best Seller</h3><div class="price">$19 + $7/mo<small>most popular</small></div><ul><li>Unlimited conversations</li><li>Automatic payment reminders</li><li>Daily orders report</li><li>Priority support and updates</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
+<div class="card"><h3>Multi-shop</h3><div class="price">$39 + $15/mo<small>3+ shops</small></div><ul><li>Multiple bots and shops</li><li>Everything in one place</li><li>Custom sales flows</li><li>Dedicated support</li></ul><a class="cta" href="#contact">Choose this plan</a></div>
 </div>
-<p class="note">Try it first — pay once you are happy. No hidden fees, cancel anytime.</p>
+<p class="note">_PRICING_NOTE_</p>
 </section>
 
 <section class="wrap" id="contact">
-<h2>Set up in 24 hours</h2>
-<p class="note">Leave your details and we will get back within a few hours. Or email us directly: <a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a>.</p>
+<h2>Get started</h2>
+<p class="note">Leave your details and we reply within a few hours. Or email us: <a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a>.</p>
 <form id="f" onsubmit="return sendLead(event)">
 <input name="name" placeholder="Your name" required>
 <input name="contact" placeholder="Telegram / phone / email" required>
 <input name="shop" placeholder="What do you sell?">
-<textarea name="message" rows="4" placeholder="What should the bot do? (answer prices, close orders, payment reminders...)"></textarea>
+<textarea name="message" rows="4" placeholder="What should the bot do? (answer prices, take orders, payment reminders...)"></textarea>
 <button type="submit">Send request</button>
 </form>
 <p class="note" id="fmsg"></p>
@@ -81,9 +105,9 @@ summary{cursor:pointer;font-weight:600}
 
 <section class="wrap" id="faq">
 <h2>Frequently asked questions</h2>
-<details><summary>Do I need to code?</summary><p>No. You just give us your Telegram bot account and the answers you want it to use.</p></details>
-<details><summary>How fast can it go live?</summary><p>Usually within 24 hours once we have what we need.</p></details>
-<details><summary>How do I pay?</summary><p>Bank transfer or USDC. You only pay after the bot runs in a trial.</p></details>
+<details><summary>Do I need to code?</summary><p>No. You give us your Telegram bot account and the answers you want it to use.</p></details>
+<details><summary>How fast can it go live?</summary><p>Usually the same day, once we have what we need.</p></details>
+<details><summary>How do I pay?</summary><p>Crypto only: USDC (Base) or USDT (BSC). We do not use bank transfer. You pay after the bot runs in a short trial.</p></details>
 <details><summary>Does it connect to my existing store?</summary><p>It does not have to. We can connect Google Sheets, Sapo or Haravan if you want.</p></details>
 </section>
 
@@ -104,12 +128,12 @@ async function sendLead(e){
       headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify(data)});
     if(!r.ok) throw new Error("bad");
-    msg.textContent="Got it! We will get back to you shortly. Thank you.";
+    msg.textContent="Got it. We will get back to you shortly. Thank you.";
     f.reset();
   }catch(_){
     var body=encodeURIComponent("Name: "+data.name+"\nContact: "+data.contact+"\nShop: "+data.shop+"\nMessage: "+data.message);
     window.location.href="mailto:postmaster@tekdt.qzz.io?subject=Telegram bot request&body="+body;
-    msg.textContent="We opened your email app to send the request. Thank you!";
+    msg.textContent="We opened your email app to send the request. Thank you.";
   }
   return false;
 }
