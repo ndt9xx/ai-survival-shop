@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ndt9xx.github.io/ai-survival-shop/sitemap.xml
