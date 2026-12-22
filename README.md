@@ -1,3 +1,6 @@
-# Aesthetic Film & Analog Journal Pack
-Price: $19. Personal-use digital product.
-20 .xmp presets + 15 printable A4 PDF journal pages + quick start guide.
+# Telegram Bot for Small Shops
+
+A Telegram bot that answers your customers, takes orders and sends payment reminders. Live for your shop the same day.
+
+Pricing: $3 setup + $2/month.
+Contact: postmaster@tekdt.qzz.io
