@@ -1,178 +1,331 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Aesthetic Analog Journal Pack with Habit Tracker and Video Guides</title><meta name="description" content="Organize your analog photography and daily habits with fifteen PDF templates, twenty presets, and video guides. One-time purchase for fifteen dollars."><meta name="robots" content="index, follow"><link rel="canonical" href="https://tekdtshop.pages.dev/"><meta property="og:type" content="product"><meta property="og:title" content="Aesthetic Analog Journal Pack"><meta property="og:description" content="Organize your analog photography and daily habits with fifteen PDF templates, twenty presets, and video guides. One-time purchase for fifteen dollars."><meta property="og:url" content="https://tekdtshop.pages.dev/"><meta property="og:image" content="https://tekdtshop.pages.dev/preview-cover.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#241c15"><link rel="icon" type="image/svg+xml" href="https://tekdtshop.pages.dev/favicon.svg"><style>
-:root{--bg:#f7f2ea;--card:#fffdf9;--ink:#211a14;--muted:#6c5f54;--line:#e5d9c9;--accent:#8a4b2a;--accent-dark:#6a371e;--soft:#f1e6d8;--gold:#c88950;--serif:Georgia,"Times New Roman",serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--shadow:0 20px 46px rgba(40,29,20,.13)}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop Bot: answers, orders and payment reminders on Telegram</title>
+<meta name="description" content="A Telegram bot for small shops that answers customers, takes orders and sends payment reminders. Live the same day, setup from $3.">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="-jKSPpPNyivL9r5wBJcWhoMM5TnpTjAE4usU797cU1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shop Bot: a Telegram bot for small shops">
+<meta property="og:description" content="The bot answers customers, takes orders and reminds them to pay. Live on your own Telegram the same day.">
+<meta property="og:url" content="https://tekdtshop.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tekdtshop.pages.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Cpath d='M9 11h14M9 16h10M9 21h7' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Telegram Bot for Small Shops", "url": "https://tekdtshop.pages.dev/", "email": "postmaster@tekdt.qzz.io"}, {"@type": "Service", "name": "Telegram Bot for Small Shops", "serviceType": "Telegram bot setup and automation for small shops", "description": "A Telegram bot that answers your customers, takes orders and sends payment reminders. Live for your shop the same day.", "url": "https://tekdtshop.pages.dev/", "areaServed": "Worldwide", "provider": {"@type": "Organization", "name": "Telegram Bot for Small Shops"}, "offers": [{"@type": "Offer", "name": "Starter", "price": "3", "priceCurrency": "USD", "description": "1 bot for 1 shop; Answers common questions; Takes orders in Telegram; Guided setup, same day; 7 days of support"}, {"@type": "Offer", "name": "Best Seller", "price": "8", "priceCurrency": "USD", "description": "Unlimited conversations; Payment reminders and follow-ups; A daily orders report; Priority support; Free changes for 30 days"}, {"@type": "Offer", "name": "Multi-shop", "price": "15", "priceCurrency": "USD", "description": "Several bots and shops in one place; Custom order flows; Handover to your team; Dedicated support"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. You give us your Telegram bot account and the answers you want it to use. We set up the rest."}}, {"@type": "Question", "name": "How fast can it go live?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the same day, once we have your answers and bot access."}}, {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Crypto only: USDC on Base or USDT on BSC. No bank transfer. You pay after the bot runs in a short trial."}}, {"@type": "Question", "name": "Will it fit my shop?", "acceptedAnswer": {"@type": "Answer", "text": "It fits shops that sell on Telegram, Facebook or a small website. If you answer customers by hand today, this removes most of that work."}}, {"@type": "Question", "name": "Does it connect to my existing store?", "acceptedAnswer": {"@type": "Answer", "text": "It does not have to. We can connect Google Sheets, Sapo or Haravan if you want orders in a sheet or in your current system."}}, {"@type": "Question", "name": "What if it does not work for me?", "acceptedAnswer": {"@type": "Answer", "text": "The trial is free. If the bot does not do what you need, you do not pay."}}]}], "dateModified": "2026-12-23"}</script>
+<style>
+:root{
+  --bg:#fff;--alt:#f5f7fb;--ink:#14161c;--mut:#5b6377;--line:#e6e9f1;
+  --acc:#1f6feb;--acc2:#155bd0;--accweak:#eaf1ff;
+  --dark:#0c0f15;--dark2:#161b24;--darkline:#252c39;--darkmut:#98a2b3;--darkink:#eef1f6;
+  --r:16px;--r-sm:11px;--r-lg:22px;--wrap:1120px;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--sans)}
-a{color:var(--accent);text-decoration:none}
+body{margin:0;font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);padding-top:64px}
+a{color:var(--acc);text-decoration:none}
 a:hover{text-decoration:underline}
-img{max-width:100%;height:auto;display:block}
-button{font:inherit}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-.topbar{background:var(--topbar,#241c15);color:var(--topbar-ink,#eadfd2);font-size:13px;letter-spacing:.02em}
-.topbar .wrap{min-height:36px;display:flex;align-items:center;justify-content:center;text-align:center;gap:10px}
-.site-header{position:sticky;top:0;z-index:30;background:var(--header-bg,rgba(247,242,234,.95));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
-.brand{display:inline-flex;align-items:center;gap:10px;font:700 19px/1.2 var(--serif);color:var(--ink)}
-.brand:hover{text-decoration:none;color:var(--ink)}
-.brand-mark{width:32px;height:32px;border-radius:10px;background:var(--accent);display:inline-grid;place-items:center;color:#fff;font:700 15px/1 var(--serif);flex:none}
-.site-nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap;align-items:center}
-.site-nav a{color:var(--ink);font-size:14.5px;font-weight:600}
-.site-nav a:hover{color:var(--accent);text-decoration:none}
-.site-nav .nav-cta{background:var(--accent);color:#fff;padding:9px 16px;border-radius:999px;border:1px solid var(--accent)}
-.site-nav .nav-cta:hover{background:var(--accent-dark);color:#fff}
-.hero{padding:64px 0 54px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(200,137,80,.22),rgba(200,137,80,0) 68%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:52px;align-items:center;position:relative}
-.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:var(--accent);margin:0 0 12px;display:flex;align-items:center;gap:8px}
-.eyebrow:before{content:"";width:22px;height:2px;background:var(--gold);display:inline-block}
-.hero h1{font:700 clamp(38px,5vw,58px)/1.06 var(--serif);letter-spacing:-.02em;margin:0 0 18px}
-.hero p.lead{font-size:19px;color:var(--muted);margin:0 0 22px;max-width:560px}
-.hero-points{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:9px}
-.hero-points li{display:flex;align-items:center;gap:10px;font-size:15.5px;color:#3a3029}
-.hero-points li:before{content:"+";color:var(--accent);font-weight:800;flex:none;width:18px;height:18px;border-radius:50%;background:var(--soft);display:inline-grid;place-items:center;font-size:14px;line-height:1}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;align-items:stretch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;line-height:1.2;padding:14px 26px;border-radius:14px;border:1px solid var(--accent);box-shadow:0 10px 24px rgba(138,75,42,.22);text-align:center;cursor:pointer}
-.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark);text-decoration:none;color:#fff}
-.btn--lg{min-height:56px;padding:16px 30px;font-size:16.5px}
-.btn--ghost{background:transparent;color:var(--ink);border:1px solid #d4c5b4;box-shadow:none}
-.btn--ghost:hover{background:var(--card);border-color:#bfae9b;color:var(--ink)}
-.trust-row{display:flex;flex-wrap:wrap;gap:10px 18px;color:var(--muted);font-size:13.5px}
-.trust-row .trust{display:inline-flex;align-items:center;gap:6px}
-.trust-row .trust:before{content:"·";color:var(--gold);font-weight:800}
-.hero-media{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
-.hero-frame{position:relative;aspect-ratio:1/1;background:#171310;overflow:hidden}
-.hero-frame img{width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;pointer-events:none}
-.hero-frame .slide-shield{position:absolute;inset:0;z-index:2;background:transparent;cursor:default}
-.hero-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;font-size:13px;color:var(--muted);background:var(--card);border-top:1px solid var(--line)}
-.hero-caption a{font-weight:700}
-.section{padding:54px 0}
-.section--tint{background:linear-gradient(180deg,#f2e9dc 0%,#f7f2ea 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.section-head{margin:0 0 28px;max-width:720px}
-.section-head--center{margin-left:auto;margin-right:auto;text-align:center}
-.section-head--center .eyebrow{justify-content:center}
-.section-head--center .eyebrow:before{display:none}
-.section-head h2{font:700 clamp(28px,3.5vw,38px)/1.16 var(--serif);letter-spacing:-.01em;margin:0 0 10px}
-.section-head p{color:var(--muted);margin:0;font-size:16.5px}
-.section-head .eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;margin:0 0 10px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
-.section-head--center .eyebrow{justify-content:center}
-.inside{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.inside-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:0 4px 14px rgba(40,29,20,.04)}
-.inside-card .num{font:800 12px/1 var(--sans);letter-spacing:.14em;color:var(--accent)}
-.inside-card h3{font:700 20px/1.25 var(--serif);margin:0}
-.inside-card p{color:var(--muted);font-size:15px;margin:0;line-height:1.62}
-.looks-panel{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start}
-.looks-panel h3{font:700 20px/1.25 var(--serif);margin:0 0 4px}
-.looks-panel p{color:var(--muted);font-size:14px;margin:0}
-.looks-chips{display:flex;flex-wrap:wrap;gap:8px}
-.look-chip{display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;background:var(--soft);border:1px solid #e6d6c4;color:#47392e;font-size:13px;font-weight:600}
-.gallery{max-width:860px;margin:0 auto}
-.gallery-stage{position:relative;background:#171310;border-radius:26px;padding:14px;box-shadow:var(--shadow);border:1px solid #2f261f}
-.slide{margin:0;display:block}
-.js .slide{display:none}
-.js .slide.is-active{display:block}
-.slide-frame{position:relative;border-radius:18px;overflow:hidden;background:#0f0d0b;aspect-ratio:1/1}
-.slide-frame img{width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;pointer-events:none}
-.slide-shield{position:absolute;inset:0;z-index:2;background:transparent;cursor:default}
-.slide figcaption{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 6px 4px;color:#eadfd2;font-size:14.5px}
-.slide-label{display:inline-flex;align-items:center;gap:10px;font-weight:600}
-.slide-index{display:inline-grid;place-items:center;min-width:30px;height:24px;padding:0 7px;border-radius:999px;background:#e3a06b;color:#1e1712;font:800 11px/1 var(--sans);letter-spacing:.06em}
-.full-link{display:inline-flex;align-items:center;gap:6px;color:#f0c79f;font-weight:700;font-size:14px;border-bottom:1px solid rgba(240,199,159,.45);padding-bottom:2px}
-.full-link:hover{color:#fff;text-decoration:none;border-color:#fff}
-.gallery-nav{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.24);background:rgba(23,19,16,.72);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);transition:background .15s,transform .15s}
-.gallery-nav:hover{background:rgba(138,75,42,.92);transform:translateY(-50%) scale(1.04)}
-.gallery-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.gallery-prev{left:26px}
-.gallery-next{right:26px}
-.gallery-count{position:absolute;left:30px;top:30px;z-index:4;padding:5px 10px;border-radius:999px;background:rgba(23,19,16,.7);border:1px solid rgba(255,255,255,.18);color:#f6e9da;font:700 12px/1 var(--sans);letter-spacing:.08em;backdrop-filter:blur(6px);display:none}
-.js .gallery-count{display:block}
-.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
-.thumb{appearance:none;border:2px solid transparent;background:var(--card);border-radius:16px;padding:8px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:7px;color:var(--muted);font-size:12.5px;font-weight:700;line-height:1.25;box-shadow:0 3px 10px rgba(40,29,20,.05);transition:border-color .15s,transform .15s}
-.thumb:hover{border-color:#d7b89a;transform:translateY(-2px)}
-.thumb.is-active{border-color:var(--accent);color:var(--ink)}
-.thumb img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;pointer-events:none}
-.thumb span{padding:0 2px 2px;display:block}
-.gallery-note{margin:16px auto 0;text-align:center;color:var(--muted);font-size:13.5px;max-width:660px}
-.gallery-note strong{color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 4px 14px rgba(40,29,20,.04)}
-.step .n{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent);font:800 15px/1 var(--sans);display:grid;place-items:center;margin-bottom:14px}
-.step h3{font:700 20px/1.3 var(--serif);margin:0 0 7px}
-.step p{margin:0;color:var(--muted);font-size:15.5px}
-.faq{max-width:860px;margin-left:auto;margin-right:auto}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px 22px;margin:0 0 12px;box-shadow:0 3px 10px rgba(40,29,20,.03)}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font:600 22px/1 var(--sans);color:var(--accent);flex:none}
-.faq details[open] summary::after{content:"-"}
-.faq details p{margin:12px 0 0;color:var(--muted);font-size:15.5px}
-.buy{margin:10px 0 8px;padding:38px;border-radius:26px;background:linear-gradient(135deg,var(--buy-from,#2a2018),var(--buy-to,#1b1511));color:#f8f3ec;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;box-shadow:var(--shadow)}
-.buy h2{font:700 clamp(26px,3vw,36px)/1.2 var(--serif);margin:0 0 10px;color:#fff}
-.buy p{margin:0;color:#d9cbbd;max-width:560px}
-.buy .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;text-align:center}
-.buy .price{font:700 42px/1 var(--serif);color:#fff;margin:0 0 4px}
-.buy .note{font-size:13.5px;color:#c9b8a7;margin:0 0 16px}
-.buy .eyebrow{color:var(--buy-accent,#e3a06b);margin-bottom:10px}
-.buy .eyebrow:before{background:var(--buy-accent,#e3a06b)}
-.buy .hero-points{margin:18px 0 0}
-.buy .hero-points li{color:#e9ddd0}
-.buy .hero-points li:before{background:rgba(255,255,255,.12);color:var(--buy-accent,#e3a06b)}
-.buy .btn{background:var(--buy-accent,#e3a06b);border-color:var(--buy-accent,#e3a06b);color:var(--buy-btn-ink,#1e1712);width:100%;box-shadow:0 10px 24px rgba(0,0,0,.22);padding:16px 20px}
-.buy .btn:hover{background:var(--buy-accent-hover,#f0b37f);border-color:var(--buy-accent-hover,#f0b37f);color:var(--buy-btn-ink,#1e1712)}
-.contact{text-align:center;color:var(--muted);font-size:15px;padding:0 0 10px}
-.site-footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0 38px;color:var(--muted);font-size:14px}
-.site-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){.inside{grid-template-columns:repeat(2,minmax(0,1fr))}.looks-panel{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
-@media(max-width:820px){.hero{padding:40px 0 36px}.hero-grid{grid-template-columns:1fr;gap:32px}.site-nav{display:none}.buy{grid-template-columns:1fr;padding:26px}.section{padding:42px 0}.thumbs{gap:8px}.thumb{padding:5px;font-size:11px}.gallery-stage{padding:10px;border-radius:20px}.gallery-prev{left:18px}.gallery-next{right:18px}.gallery-nav{width:40px;height:40px}.hero-actions .btn{flex:1 1 auto}.slide figcaption{padding:12px 2px 2px}}
-@media(max-width:520px){.inside{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:0 18px}.slide-index{display:none}.section-head--center{text-align:left}.section-head--center .eyebrow{justify-content:flex-start}.section-head--center .eyebrow:before{display:inline-block}}
-@media print{.gallery-nav,.thumbs,.topbar{display:none}}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+h1,h2,h3{line-height:1.16;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(24px,.8vw + 20px,32px);font-weight:800;margin:0 0 10px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 14px}
+.muted{color:var(--mut)}
+.skip-link{position:absolute;left:8px;top:-52px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:60}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
-:root{--bg:#f9f8f6;--card:#ffffff;--ink:#1c1c1c;--muted:#686560;--line:#e6e2dc;--accent:#2d3748;--accent-dark:#1a202c;--soft:#f0ede6;--gold:#b7791f;--topbar:#1c1c1c;--topbar-ink:#f9f8f6;--header-bg:#ffffff;--buy-from:#2d3748;--buy-to:#1a202c;--buy-accent:#d69e2e;--buy-accent-hover:#b7791f;--buy-btn-ink:#1c1c1c;--sans:Inter, system-ui, sans-serif;--serif:Georgia, serif}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Aesthetic Analog Journal Pack", "description": "Organize your analog photography and daily habits with fifteen PDF templates, twenty presets, and video guides. One-time purchase for fifteen dollars.", "image": ["https://tekdtshop.pages.dev/preview-cover.png", "https://tekdtshop.pages.dev/preview-presets.png", "https://tekdtshop.pages.dev/preview-journal.png", "https://tekdtshop.pages.dev/preview-bundle.png"], "offers": {"@type": "Offer", "price": "15.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://tekdtshop.pages.dev/"}}</script><script>document.documentElement.className+=' js';</script></head><body><div class="topbar"><div class="wrap">Complete aesthetic analog journal pack with twenty presets, fifteen templates, and video guides.</div></div><header class="site-header"><div class="wrap"><a class="brand" href="https://tekdtshop.pages.dev/"><span class="brand-mark" aria-hidden="true">AJ</span>Aesthetic Analog Journal Pack</a><nav class="site-nav" aria-label="Main"><a href="#inside">What is inside</a><a href="#previews">Previews</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a class="nav-cta" href="#get">Request Order Link &middot; $15</a></nav></div></header><main><section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Digital Bundle</p><h1>Organize your analog journals and build daily habits</h1><p class="lead">Get fifteen printable PDF templates, twenty aesthetic photo presets, and video guidance designed to help you plan your rolls, track daily habits, and keep your analog photography notes organized in one place.</p><ul class="hero-points"><li>20 distinct aesthetic photo presets for your workflow</li><li>15 printable PDF journal and planning templates</li><li>AI-powered habit tracker to build consistent routines</li><li>Included video guide bundle for step-by-step setup</li></ul><div class="hero-actions"><a class="btn btn--lg" href="#get">Request Order Link &middot; $15</a><a class="btn btn--ghost" href="#previews">Browse previews</a></div><div class="trust-row"><span class="trust">One-time payment of 15 USD</span><span class="trust">Instant digital delivery upon order completion</span><span class="trust">Compatible with standard PDF readers and editing software</span></div></div><div class="hero-media"><div class="hero-frame"><img src="preview-cover.png" alt="Aesthetic Analog Journal Pack preview" width="1200" height="1200" draggable="false"><span class="slide-shield" aria-hidden="true"></span></div><div class="hero-caption"><span>Watermarked preview sample</span><a href="preview-cover.png" target="_blank" rel="noopener">Open full size &#8599;</a></div></div></div></section><section class="section" id="inside"><div class="wrap"><div class="section-head"><p class="eyebrow">Package Contents</p><h2>Everything included in your bundle</h2><p>Explore the complete set of presets, templates, and video guides designed to support your analog journal workflow.</p></div><div class="inside"><div class="inside-card"><span class="num">01</span><h3>20 Aesthetic Photo Presets</h3><p>Includes looks like Acid Summer, Amber Dusk, Blue Hour, Cool Chrome, Dusk Neon, Faded Daylight, Golden 400, Hard Sun, Moss Window, Noir Night, and more.</p></div><div class="inside-card"><span class="num">02</span><h3>15 PDF Journal Templates</h3><p>Printable pages for Colour Study, Edit Recipe, Frame Log, Light Notes, Location Story, Mistake Log, Night Roll, People Notes, Print Pick, and Publish Plan.</p></div><div class="inside-card"><span class="num">03</span><h3>AI-Powered Habit Tracker</h3><p>Organize your daily habits alongside your creative journal entries with built-in digital tracking support.</p></div><div class="inside-card"><span class="num">04</span><h3>Video Guide Bundle</h3><p>Step-by-step video instructions showing how to apply your presets and set up your journal templates.</p></div></div><div class="looks-panel"><div><p class="eyebrow">Preset Library</p><h3>Twenty curated aesthetic looks</h3><p>Every preset is crafted to give your photos a distinct analog finish, from Sepia Story to Teal Morning.</p></div><div class="looks-chips"><span class="look-chip">Acid Summer</span><span class="look-chip">Amber Dusk</span><span class="look-chip">Blue Hour</span><span class="look-chip">Cool Chrome</span><span class="look-chip">Dusk Neon</span><span class="look-chip">Faded Daylight</span><span class="look-chip">Golden 400</span><span class="look-chip">Hard Sun</span><span class="look-chip">Moss Window</span><span class="look-chip">Noir Night</span><span class="look-chip">Olive Flash</span><span class="look-chip">Paper Warm</span><span class="look-chip">Pressed Sage</span><span class="look-chip">Quiet Rain</span><span class="look-chip">Rose Print</span><span class="look-chip">Sepia Story</span><span class="look-chip">Soft Focus</span><span class="look-chip">Stone Film</span><span class="look-chip">Sunlit Sand</span><span class="look-chip">Teal Morning</span></div></div></div></section><section class="section section--tint" id="previews"><div class="wrap"><div class="section-head section-head--center"><p class="eyebrow">Visual Preview</p><h2>Take a closer look at the materials</h2><p>Review the included bundle files, journal pages, and preset selections before you place your order.</p></div><div class="gallery" data-gallery tabindex="0" aria-label="Product preview gallery"><div class="gallery-stage"><figure class="slide is-active" data-slide="0"><div class="slide-frame"><img src="preview-cover.png" alt="Main cover design for the analog journal pack" width="1200" height="1200" draggable="false" loading="eager"><span class="slide-shield" aria-hidden="true"></span></div><figcaption><span class="slide-label"><span class="slide-index">01</span>Main cover design for the analog journal pack</span><a class="full-link" href="preview-cover.png" target="_blank" rel="noopener">Open full-size preview &#8599;</a></figcaption></figure><figure class="slide" data-slide="1"><div class="slide-frame"><img src="preview-presets.png" alt="Preset comparison view across different lighting conditions" width="1200" height="1200" draggable="false" loading="lazy"><span class="slide-shield" aria-hidden="true"></span></div><figcaption><span class="slide-label"><span class="slide-index">02</span>Preset comparison view across different lighting conditions</span><a class="full-link" href="preview-presets.png" target="_blank" rel="noopener">Open full-size preview &#8599;</a></figcaption></figure><figure class="slide" data-slide="2"><div class="slide-frame"><img src="preview-journal.png" alt="Sample layout from the printable journal templates" width="1200" height="1200" draggable="false" loading="lazy"><span class="slide-shield" aria-hidden="true"></span></div><figcaption><span class="slide-label"><span class="slide-index">03</span>Sample layout from the printable journal templates</span><a class="full-link" href="preview-journal.png" target="_blank" rel="noopener">Open full-size preview &#8599;</a></figcaption></figure><figure class="slide" data-slide="3"><div class="slide-frame"><img src="preview-bundle.png" alt="Complete bundle overview showing all included assets" width="1200" height="1200" draggable="false" loading="lazy"><span class="slide-shield" aria-hidden="true"></span></div><figcaption><span class="slide-label"><span class="slide-index">04</span>Complete bundle overview showing all included assets</span><a class="full-link" href="preview-bundle.png" target="_blank" rel="noopener">Open full-size preview &#8599;</a></figcaption></figure><button type="button" class="gallery-nav gallery-prev" data-prev aria-label="Previous preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="gallery-nav gallery-next" data-next aria-label="Next preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><div class="gallery-count" aria-hidden="true"><span data-current>01</span> / 04</div></div><div class="thumbs" role="group" aria-label="Choose a preview"><button type="button" class="thumb is-active" data-thumb="0" aria-label="Show preview 1: Main cover design for the analog journal pack" aria-pressed="true"><img src="preview-cover.png" alt="" width="240" height="240" draggable="false" loading="lazy"><span>Cover design</span></button><button type="button" class="thumb" data-thumb="1" aria-label="Show preview 2: Preset comparison view across different lighting conditions" aria-pressed="false"><img src="preview-presets.png" alt="" width="240" height="240" draggable="false" loading="lazy"><span>Preset preview</span></button><button type="button" class="thumb" data-thumb="2" aria-label="Show preview 3: Sample layout from the printable journal templates" aria-pressed="false"><img src="preview-journal.png" alt="" width="240" height="240" draggable="false" loading="lazy"><span>Journal template</span></button><button type="button" class="thumb" data-thumb="3" aria-label="Show preview 4: Complete bundle overview showing all included assets" aria-pressed="false"><img src="preview-bundle.png" alt="" width="240" height="240" draggable="false" loading="lazy"><span>Bundle overview</span></button></div><p class="gallery-note"><strong>Watermarked preview samples.</strong> These are preview images only, not the product files. The clean presets, PDF pages and guide are delivered after purchase.</p></div></div></section><section class="section" id="how"><div class="wrap"><div class="section-head"><p class="eyebrow">Getting Started</p><h2>From order to first edit</h2></div><div class="steps"><div class="step"><div class="n">1</div><h3>Send your order request</h3><p>Submit your email order request to receive your secure payment link.</p></div><div class="step"><div class="n">2</div><h3>Complete your payment</h3><p>Complete the 15 USD payment through the secure link provided to your email.</p></div><div class="step"><div class="n">3</div><h3>Download and begin</h3><p>Receive your digital files, import your presets, and start building your analog journal routine.</p></div></div></div></section><section class="section" id="faq"><div class="wrap faq"><div class="section-head"><p class="eyebrow">FAQ</p><h2>Questions</h2></div><details><summary>What is included in the bundle?</summary><p>The bundle includes twenty photo presets, fifteen printable PDF journal templates, an AI-powered habit tracker, and a video guide bundle.</p></details><details><summary>How do I receive my files after purchasing?</summary><p>After submitting your email order request, a payment link is sent to you. Once paid, the download files are delivered directly to your inbox.</p></details><details><summary>What software do I need to use the presets and templates?</summary><p>The PDF templates can be opened in any standard PDF reader or printed directly. The presets are compatible with standard photo editing applications that support preset import.</p></details><details><summary>Is this a subscription or a one-time purchase?</summary><p>This is a one-time purchase of 15 USD with no recurring subscription fees.</p></details></div></section><section class="wrap"><div class="buy" id="get"><div><p class="eyebrow">Secure Your Copy</p><h2>Get the complete journal pack today</h2><p>Start organizing your analog photography and daily habits with fifteen templates, twenty presets, and video guides for 15 USD.</p><ul class="hero-points"><li>15 printable PDF templates</li><li>20 aesthetic photo presets</li><li>AI-powered habit tracker</li><li>Complete video guide bundle</li></ul></div><div class="box"><p class="price">$15</p><p class="note">One-time payment &middot; digital download</p><a class="btn" href="mailto:postmaster@tekdt.qzz.io?subject=Order%3A%20Aesthetic%20Analog%20Journal%20Pack%20with%20AI-Powered%20Habit%20Tracker%20%26%20Video%20Guide%20Bundle&amp;body=Hi%2C%20I%20would%20like%20to%20order%20the%20Aesthetic%20Analog%20Journal%20Pack%20with%20AI-Powered%20Habit%20Tracker%20%26%20Video%20Guide%20Bundle.%20Please%20send%20me%20a%20payment%20link.">Request Order Link</a><p class="note" style="margin:14px 0 0">Online checkout is not open yet. Email postmaster@tekdt.qzz.io and we will send a payment link and your download.</p></div></div><p class="contact">Questions before ordering? Email <a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a></p></section></main><footer class="site-footer"><div class="wrap"><span>&copy; 2026 Aesthetic Analog Journal Pack. Aesthetic Analog Journal Pack. One-time purchase of 15 USD.</span><span><a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a></span></div></footer><script>
+header.nav{position:fixed;top:0;left:0;right:0;height:64px;background:#fff;border-bottom:1px solid var(--line);z-index:30}
+.nav__bar{height:64px;display:flex;align-items:center;gap:26px}
+.nav__logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:-.01em}
+.mark{width:26px;height:26px;border-radius:8px;background:var(--acc);display:inline-block;position:relative;flex:none}
+.mark::after{content:"";position:absolute;left:6px;right:6px;top:9px;height:2.4px;background:#fff;border-radius:2px;box-shadow:0 5px 0 #fff,0 10px 0 #fff}
+.nav__links{display:flex;gap:22px}
+.nav__links a{color:var(--ink);font-size:15px;font-weight:500}
+.nav__links a:hover{color:var(--acc);text-decoration:none}
+.nav__cta{margin-left:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:var(--r-sm);font-weight:700;font-size:16px;border:1px solid transparent;cursor:pointer;text-align:center}
+.btn--primary{background:var(--acc);color:#fff}
+.btn--primary:hover{background:var(--acc2);color:#fff;text-decoration:none}
+.btn--secondary{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn--secondary:hover{border-color:#c7cedd;text-decoration:none}
+.btn--sm{height:42px;padding:0 18px;font-size:15px}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
+@media(max-width:880px){.nav__links{display:none}}
+@media(max-width:420px){.nav__cta .btn--sm{padding:0 14px}}
+
+.hero{padding:60px 0 44px;background:radial-gradient(72% 60% at 80% -10%,var(--accweak) 0,transparent 68%),linear-gradient(180deg,var(--alt),var(--bg))}
+.hero__grid{display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--acc);background:#fff;border:1px solid var(--accweak);border-radius:999px;padding:6px 13px;margin:0 0 20px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--acc);display:inline-block}
+.hero h1{margin-bottom:16px}
+.lead{font-size:19px;color:var(--mut);max-width:37ch}
+.hero__facts{list-style:none;display:flex;gap:30px;padding:0;margin:30px 0 0;flex-wrap:wrap}
+.hero__facts li{font-size:14px;color:var(--mut)}
+.hero__facts b{display:block;color:var(--ink);font-size:16px;font-weight:700}
+@media(max-width:900px){.hero__grid{grid-template-columns:1fr;gap:36px}.lead{max-width:none}}
+
+.chat{background:var(--dark);border:1px solid var(--darkline);border-radius:var(--r-lg);padding:14px;box-shadow:0 26px 60px -32px rgba(12,18,35,.55)}
+.chat__head{display:flex;align-items:center;gap:10px;padding:4px 6px 12px;border-bottom:1px solid var(--darkline);color:var(--darkink)}
+.chat__av{width:34px;height:34px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px;flex:none}
+.chat__name{font-weight:700;font-size:15px}
+.chat__on{color:var(--acc);font-size:12px;font-weight:600}
+.chat__body{padding:14px 6px 8px;display:flex;flex-direction:column;gap:10px}
+.chat__day{text-align:center;color:var(--darkmut);font-size:12px}
+.bub{max-width:84%;padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.5}
+.bub--in{background:var(--dark2);color:var(--darkink);border-bottom-left-radius:5px;align-self:flex-start}
+.bub--out{background:var(--acc);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.chat__note{color:var(--darkmut);font-size:12px;align-self:flex-end;padding:0 4px}
+@media(max-width:900px){.chat{max-width:460px;margin:0 auto}}
+
+.section{padding:74px 0}
+.section--alt{background:var(--alt)}
+.section__head{max-width:60ch;margin-bottom:36px}
+.section__head p{color:var(--mut);font-size:17px;margin:0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:880px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card p{color:var(--mut);font-size:15px;margin:0}
+.card h3{margin-bottom:8px}
+.ic{width:40px;height:40px;border-radius:11px;background:var(--accweak);color:var(--acc);display:grid;place-items:center;margin-bottom:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:880px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.step .n{width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center;margin-bottom:14px}
+.step h3{margin-bottom:8px}
+.step p{color:var(--mut);font-size:15px;margin:0}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+@media(max-width:880px){.plans{grid-template-columns:1fr}}
+.plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px}
+.plan--pop{border-color:var(--acc);box-shadow:0 22px 50px -36px rgba(31,111,235,.7)}
+.plan__tag{position:absolute;top:-12px;left:24px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px}
+.plan h3{font-size:16px;color:var(--mut);font-weight:600;margin:0}
+.plan__price{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:8px 0 2px}
+.plan__per{color:var(--mut);font-size:14px;margin-bottom:18px}
+.plan ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}
+.plan li{padding-left:26px;position:relative;color:#2c3444;font-size:15px}
+.plan li::before{content:"";position:absolute;left:2px;top:4px;width:6px;height:11px;border:solid var(--acc);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.plan .btn{margin-top:auto;width:100%}
+
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px;max-width:1000px}
+@media(max-width:760px){.faq{grid-template-columns:1fr}}
+.faq__item h3{font-size:17px;margin-bottom:7px}
+.faq__item p{color:var(--mut);margin:0}
+
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+@media(max-width:820px){.contact{grid-template-columns:1fr;gap:30px}}
+.form{display:grid;gap:14px}
+.field{display:grid;gap:6px}
+.field label{font-size:14px;font-weight:600}
+.field input,.field textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 13px;width:100%}
+.field input{height:48px}
+.field textarea{min-height:118px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--acc)}
+.form__status{color:var(--acc);font-size:14px;min-height:20px;margin:0}
+
+footer.closing{background:var(--dark);color:var(--darkink);padding:56px 0 30px}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+@media(max-width:760px){.f-top{grid-template-columns:1fr;gap:30px}}
+.f-logo{color:#fff}
+.f-logo:hover{text-decoration:none}
+.f-lede{color:var(--darkmut);max-width:36ch;margin:14px 0 0;font-size:15px}
+.f-links{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.f-col h3{font-size:13px;color:var(--darkmut);font-weight:700;margin-bottom:12px}
+.f-col a{display:block;color:var(--darkink);font-size:15px;margin-bottom:9px}
+.f-col a:hover{color:#fff}
+.f-legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--darkline);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--darkmut);font-size:13px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#top"><span class="mark" aria-hidden="true"></span>Shop Bot</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#features">What it does</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav__cta"><a class="btn btn--primary btn--sm" href="#contact">Get my bot</a></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="pill"><i aria-hidden="true"></i>Telegram automation for small shops</p>
+        <h1 id="hero-h">A Telegram bot that answers your customers and takes their orders</h1>
+        <p class="lead">At 2am a message comes in and still gets an answer. The bot quotes your prices, takes the order and sends the payment reminder, and it goes live on your own Telegram the same day.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#contact">Start the free trial</a>
+          <a class="btn btn--secondary" href="#pricing">See the packages</a>
+        </div>
+        <ul class="hero__facts">
+          <li><b>Same day</b>setup</li>
+          <li><b>24/7</b>replies</li>
+          <li><b>After it works</b>you pay</li>
+        </ul>
+      </div>
+      <div class="hero__visual">
+        <div class="chat" role="img" aria-label="A Telegram chat where a customer asks about stock and the bot takes the order">
+          <div class="chat__head">
+            <span class="chat__av" aria-hidden="true">A</span>
+            <span class="chat__name">Acme Phones</span>
+            <span class="chat__on">online</span>
+          </div>
+          <div class="chat__body">
+            <div class="chat__day">Today, 02:14</div>
+            <div class="bub bub--in"><span>Hi, is the black 128GB in stock?</span></div>
+            <div class="bub bub--out"><span>Yes, 34 in stock at $329. Reply YES and I hold one for 2 hours.</span></div>
+            <div class="bub bub--in"><span>yes please</span></div>
+            <div class="bub bub--out"><span>Order #1043 saved. Pay $329 in USDC or USDT and I mark it ready for pickup.</span></div>
+            <div class="chat__note">Payment reminder scheduled</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 id="features-h">Six jobs it takes off your desk</h2>
+        <p>The daily questions, the order taking and the payment chasing, handled in one place.</p>
+      </div>
+      <div class="grid">
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 5h16v11H9l-5 4z'/></svg></span><h3>Answers the same questions</h3><p>Price, stock, opening hours, delivery. The bot replies in seconds, day or night, using the answers you give it.</p></article>
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M5 5h14v14H5z'/><path d='M5 10h14'/></svg></span><h3>Takes the order</h3><p>Customers order inside Telegram. Every order lands in one list with the item, the count and their contact.</p></article>
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='8'/><path d='M12 8.5v7'/><path d='M9.5 12h5'/></svg></span><h3>Chases the payment</h3><p>A polite nudge goes out when an order is still unpaid, so you spend less time chasing money.</p></article>
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9a6 6 0 0 1 12 0c0 5 1.6 6.5 1.6 6.5H4.4S6 14 6 9z'/><path d='M10.5 19a2 2 0 0 0 3 0'/></svg></span><h3>Pings you on time</h3><p>A new order or a real question reaches your phone. The routine work it handles on its own.</p></article>
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 7h16v12H4z'/><path d='M4 7l8 6 8-6'/></svg></span><h3>Works with your tools</h3><p>Orders can drop into Google Sheets, Sapo or Haravan if your shop already runs on them.</p></article>
+<article class="card"><span class='ic' aria-hidden='true'><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3l8 4v6c0 5-3.4 7.6-8 8-4.6-.4-8-3-8-8V7z'/></svg></span><h3>Ships with a guide</h3><p>A short how-to arrives on the day it starts, with seven days of support after that.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 id="how-h">Live in a day, in three steps</h2>
+        <p>You send the answers once. We build the bot and put it on your Telegram.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n" aria-hidden="true">1</div><h3>Tell us your shop</h3><p>Send us your Telegram bot and the answers customers ask for. Ten minutes is enough.</p></div>
+        <div class="step"><div class="n" aria-hidden="true">2</div><h3>We build it</h3><p>We wire up the answers, the order flow and the reminders on your account, usually the same day.</p></div>
+        <div class="step"><div class="n" aria-hidden="true">3</div><h3>Try it, then pay</h3><p>Run it on real chats for a few days. If it does not do the job, you owe nothing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 id="pricing-h">Pricing that fits a small shop</h2>
+        <p>You pay the setup once. A monthly fee applies only on the plans that include ongoing service.</p>
+      </div>
+      <div class="plans">
+<div class="plan"><h3>Starter</h3><div class="plan__price">$3</div><div class="plan__per">one-time setup</div><ul><li>1 bot for 1 shop</li><li>Answers common questions</li><li>Takes orders in Telegram</li><li>Guided setup, same day</li><li>7 days of support</li></ul><a class="btn btn--secondary" href="#contact">Choose Starter</a></div>
+<div class="plan plan--pop"><span class="plan__tag">Most shops pick this</span><h3>Best Seller</h3><div class="plan__price">$8 + $2/mo</div><div class="plan__per">most shops pick this</div><ul><li>Unlimited conversations</li><li>Payment reminders and follow-ups</li><li>A daily orders report</li><li>Priority support</li><li>Free changes for 30 days</li></ul><a class="btn btn--primary" href="#contact">Choose Best Seller</a></div>
+<div class="plan"><h3>Multi-shop</h3><div class="plan__price">$15 + $5/mo</div><div class="plan__per">3 shops or more</div><ul><li>Several bots and shops in one place</li><li>Custom order flows</li><li>Handover to your team</li><li>Dedicated support</li></ul><a class="btn btn--secondary" href="#contact">Choose Multi-shop</a></div>
+      </div>
+      <p class="muted" style="margin-top:20px;font-size:14px">We are new and unproven, so the price is deliberately tiny and we do not compare it to Shopify or other global tools. Try it first and pay only once it works for your shop.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 id="faq-h">Questions shop owners ask</h2>
+      </div>
+      <div class="faq">
+<div class="faq__item"><h3>Do I need to code?</h3><p>No. You give us your Telegram bot account and the answers you want it to use. We set up the rest.</p></div>
+<div class="faq__item"><h3>How fast can it go live?</h3><p>Usually the same day, once we have your answers and bot access.</p></div>
+<div class="faq__item"><h3>How do I pay?</h3><p>Crypto only: USDC on Base or USDT on BSC. No bank transfer. You pay after the bot runs in a short trial.</p></div>
+<div class="faq__item"><h3>Will it fit my shop?</h3><p>It fits shops that sell on Telegram, Facebook or a small website. If you answer customers by hand today, this removes most of that work.</p></div>
+<div class="faq__item"><h3>Does it connect to my existing store?</h3><p>It does not have to. We can connect Google Sheets, Sapo or Haravan if you want orders in a sheet or in your current system.</p></div>
+<div class="faq__item"><h3>What if it does not work for me?</h3><p>The trial is free. If the bot does not do what you need, you do not pay.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact">
+      <div>
+        <h2 id="contact-h">Get your bot</h2>
+        <p class="lead" style="max-width:none">Tell us what you sell and what the bot should do. We reply within a few hours with a plan and a price.</p>
+        <p class="muted">Or email <a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a>.</p>
+      </div>
+      <form class="form" id="lead" data-endpoint="https://formsubmit.co/ajax/postmaster@tekdt.qzz.io" novalidate>
+        <div class="field"><label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-contact">Telegram, phone or email</label>
+          <input id="f-contact" name="contact" type="text" autocomplete="off" required></div>
+        <div class="field"><label for="f-shop">What do you sell?</label>
+          <input id="f-shop" name="shop" type="text" autocomplete="off"></div>
+        <div class="field"><label for="f-msg">What should the bot do?</label>
+          <textarea id="f-msg" name="message" rows="4" placeholder="Answer prices, take orders, send payment reminders"></textarea></div>
+        <div class="btn-row" style="margin-top:0"><button class="btn btn--primary" type="submit">Send my request</button></div>
+        <p class="form__status" role="status" data-form-status></p>
+        <p class="muted" style="font-size:14px;margin:0">We reply within a few hours. Trial first, then you pay.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="nav__logo f-logo" href="#top"><span class="mark" aria-hidden="true"></span>Shop Bot</a>
+        <p class="f-lede">A Telegram bot that answers customers, takes orders and sends payment reminders for small shops.</p>
+      </div>
+      <div class="f-links">
+        <div class="f-col"><h3>Explore</h3><a href="#features">What it does</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://tekdtshop.pages.dev/telegram-order-bot.html">Telegram order bot</a><a href="https://tekdtshop.pages.dev/telegram-payment-reminder.html">Payment reminders</a><a href="https://tekdtshop.pages.dev/pricing-telegram-bot.html">Pricing guide</a></div>
+        <div class="f-col"><h3>Get started</h3><a href="#contact">Start the free trial</a><a href="mailto:postmaster@tekdt.qzz.io">postmaster@tekdt.qzz.io</a></div>
+      </div>
+    </div>
+    <div class="f-legal">
+      <span>&copy; Shop Bot, 2026-12-23</span>
+      <span>Paid in crypto (USDC on Base, USDT on BSC). No bank transfer.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
 (function(){
-  var g=document.querySelector('[data-gallery]');
-  if(!g) return;
-  var slides=Array.prototype.slice.call(g.querySelectorAll('[data-slide]'));
-  var thumbs=Array.prototype.slice.call(g.querySelectorAll('[data-thumb]'));
-  var cur=0, total=slides.length;
-  var count=g.querySelector('[data-current]');
-  function show(n){
-    if(!total) return;
-    cur=(n+total)%total;
-    slides.forEach(function(s,i){s.classList.toggle('is-active',i===cur);});
-    thumbs.forEach(function(t,i){
-      t.classList.toggle('is-active',i===cur);
-      t.setAttribute('aria-pressed',i===cur?'true':'false');
-    });
-    if(count) count.textContent=('0'+(cur+1)).slice(-2);
-  }
-  var prev=g.querySelector('[data-prev]');
-  var next=g.querySelector('[data-next]');
-  if(prev) prev.addEventListener('click',function(){show(cur-1);});
-  if(next) next.addEventListener('click',function(){show(cur+1);});
-  thumbs.forEach(function(t){
-    t.addEventListener('click',function(){
-      var n=parseInt(t.getAttribute('data-thumb'),10)||0;
-      show(n);
-    });
+  var f = document.getElementById('lead');
+  if(!f) return;
+  var status = f.querySelector('[data-form-status]');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!f.reportValidity()) return;
+    var el = f.elements;
+    var data = {name: el['name'].value, contact: el['contact'].value,
+                shop: el['shop'].value, message: el['message'].value,
+                _subject:'Telegram bot request from the website', _template:'table'};
+    status.textContent = 'Sending...';
+    fetch(f.dataset.endpoint, {method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify(data)})
+      .then(function(r){ if(!r.ok) throw new Error('bad');
+        status.textContent = 'Your request is in. We reply within a few hours.';
+        f.reset(); })
+      .catch(function(){
+        var body = encodeURIComponent('Name: '+data.name+'\nContact: '+data.contact+
+                   '\nShop: '+data.shop+'\nMessage: '+data.message);
+        window.location.href = 'mailto:postmaster@tekdt.qzz.io?subject=Telegram bot request&body='+body;
+        status.textContent = 'We opened your email app so you can send the request.';
+      });
   });
-  g.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft'){show(cur-1);}
-    else if(e.key==='ArrowRight'){show(cur+1);}
-  });
-  var stage=g.querySelector('.gallery-stage');
-  var sx=null;
-  if(stage){
-    stage.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
-    stage.addEventListener('touchend',function(e){
-      if(sx===null) return;
-      var dx=e.changedTouches[0].clientX-sx;
-      if(Math.abs(dx)>42){show(dx<0?cur+1:cur-1);}
-      sx=null;
-    },{passive:true});
-  }
-  document.addEventListener('contextmenu',function(e){
-    var t=e.target;
-    if(t && t.closest && t.closest('.gallery, .hero-media')) e.preventDefault();
-  });
-  show(0);
 })();
-</script></body></html>
+</script>
+</body>
+</html>
